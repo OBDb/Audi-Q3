@@ -263,7 +263,7 @@ unsupported_commands_by_ecu:
   - 7E0.22115E
   - 7E0.221164
   - 7E0.2211BA
-  - 7E0.2211BD:Q3_PQ35_OIL_LVL_CRIT
+  - 7E0.2211BD:Q3_EOT_ECM
   - 7E0.2211C4
   - 7E0.2211C5
   - 7E0.2211F6

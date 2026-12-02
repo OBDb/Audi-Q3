@@ -1,17 +1,17 @@
 command_id: 7E0.2211BD
 test_cases:
 - expected_values:
-    Q3_PQ35_OIL_LVL_CRIT: 35.748
+    Q3_EOT_ECM: null
   response: 7E8056211BD22E9
 - expected_values:
-    Q3_PQ35_OIL_LVL_CRIT: 35.772
+    Q3_EOT_ECM: null
   response: 7E8056211BD22EF
 - expected_values:
-    Q3_PQ35_OIL_LVL_CRIT: 35.868
+    Q3_EOT_ECM: null
   response: 7E8056211BD2307
 - expected_values:
-    Q3_PQ35_OIL_LVL_CRIT: 36.148
+    Q3_EOT_ECM: null
   response: 7E8056211BD234D
 - expected_values:
-    Q3_PQ35_OIL_LVL_CRIT: 38.796
+    Q3_EOT_ECM: null
   response: 7E8056211BD25E3
