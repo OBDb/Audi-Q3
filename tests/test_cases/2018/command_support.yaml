@@ -19,6 +19,7 @@ supported_commands_by_ecu:
   - 714.77E.222299
   "7DF":
   - 7DF.0104
+  - 7DF.0105
   - 7DF.0106
   - 7DF.0131
   "7E0":
