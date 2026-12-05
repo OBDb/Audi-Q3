@@ -2,6 +2,13 @@ command_id: 713.77D.221816|fc=1
 test_cases:
 - expected_values:
     Q3_MQB_AIR_VAC: 0
+    Q3_MQB_BRK_PRESS: 19.8
+  response: |-
+    77D100E6218160107BC
+    77D21FFFFFFFFFC67FF
+    77D22FEAAAAAAAAAAAA
+- expected_values:
+    Q3_MQB_AIR_VAC: 0
     Q3_MQB_BRK_PRESS: 37.1
   response: |-
     77D100E621816010E7E
@@ -27,13 +34,6 @@ test_cases:
   response: |-
     77D100E62181601111C
     77D21FFFFFFFFFC25FF
-    77D22FEAAAAAAAAAAAA
-- expected_values:
-    Q3_MQB_AIR_VAC: 0
-    Q3_MQB_BRK_PRESS: 44.7
-  response: |-
-    77D100E621816011176
-    77D21FFFFFFFFFC36FF
     77D22FEAAAAAAAAAAAA
 - expected_values:
     Q3_MQB_AIR_VAC: 0

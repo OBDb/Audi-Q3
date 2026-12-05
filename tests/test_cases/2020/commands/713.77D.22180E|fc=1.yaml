@@ -4,3 +4,7 @@ test_cases:
     Q3_MQB_BRK_DRY_ACT: 0
     Q3_MQB_BRK_DRY_ODO_LAST: 49338
   response: 77D0762180E8000C0BA
+- expected_values:
+    Q3_MQB_BRK_DRY_ACT: 0
+    Q3_MQB_BRK_DRY_ODO_LAST: 50164
+  response: 77D0762180E8000C3F4
