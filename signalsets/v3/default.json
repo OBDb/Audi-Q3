@@ -85,7 +85,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0C"}, "freq": 1, "dbgfilter": { "to": 2018, "from": 2024 },
   "signals": [
-    {"id": "Q3_MQB_BAT_CHG_COND", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge condition"}
+    {"id": "Q3_MQB_BAT_CHG_COND", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge condition", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0E"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2024], "from": 2027 },
   "signals": [
