@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     Q3_PQ35_ODO: 117760
   response: 77E056222032E00
+- expected_values:
+    Q3_PQ35_ODO: 120350
+  response: 77E056222032F03
