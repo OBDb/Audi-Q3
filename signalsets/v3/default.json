@@ -72,7 +72,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A09"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2024 },
   "signals": [
-    {"id": "Q3_MQB_BAT_I", "path": "Battery", "fmt": { "len": 32, "max": 2147483.6469999999, "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"}
+    {"id": "Q3_MQB_BAT_I", "path": "Battery", "fmt": { "len": 32, "max": 2147483.647, "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"}
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0A"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2024 },
   "signals": [
@@ -337,7 +337,7 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "1164"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016], "from": 2018 },
   "signals": [
-    {"id": "Q3_PQ35_SRV_REGEN_DUR", "path": "Battery", "fmt": { "len": 32, "max": 715827.8822136688, "mul": 0.0001666667, "unit": "minutes" }, "name": "Service regeneration current duration"}
+    {"id": "Q3_PQ35_SRV_REGEN_DUR", "path": "Battery", "fmt": { "len": 32, "max": 715827.8823, "mul": 0.0001666667, "unit": "minutes" }, "name": "Service regeneration current duration"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "1187"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2018, 2019, 2022, 2024], "from": 2026 },
   "signals": [
@@ -485,47 +485,47 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D0"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_1_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 1"}
+    {"id": "Q3_PQ35_INJ_1_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D1"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_3_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"}
+    {"id": "Q3_PQ35_INJ_3_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D2"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_3_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 2"}
+    {"id": "Q3_PQ35_INJ_3_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D3"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2017, 2018], "from": 2020 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_2_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"}
+    {"id": "Q3_PQ35_INJ_2_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D6"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_1_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"}
+    {"id": "Q3_PQ35_INJ_1_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D8"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_4_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 2"}
+    {"id": "Q3_PQ35_INJ_4_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D9"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_2_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 2"}
+    {"id": "Q3_PQ35_INJ_2_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DC"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_1_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 3"}
+    {"id": "Q3_PQ35_INJ_1_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DD"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_3_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 3"}
+    {"id": "Q3_PQ35_INJ_3_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DE"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_4_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"}
+    {"id": "Q3_PQ35_INJ_4_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DF"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "Q3_PQ35_INJ_2_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 3"}
+    {"id": "Q3_PQ35_INJ_2_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E2"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
@@ -613,7 +613,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1156"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016], "from": 2018 },
   "signals": [
-    {"id": "Q3_PQ35_DIST_LAST_REGEN", "path": "Engine.DPF", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilometers" }, "name": "Distance since last regeneration"}
+    {"id": "Q3_PQ35_DIST_LAST_REGEN", "path": "Engine.DPF", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilometers" }, "name": "Distance since last regeneration"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "115A"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
@@ -741,7 +741,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1314"}, "freq": 1,
   "signals": [
-    {"id": "Q3_PQ35_MEAN_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 2047.96875, "mul": 0.03125, "unit": "unknown" }, "name": "Mean engine air mass"}
+    {"id": "Q3_PQ35_MEAN_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 2047.9688, "mul": 0.03125, "unit": "unknown" }, "name": "Mean engine air mass"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "133B"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
@@ -805,7 +805,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "155A"}, "freq": 1,
   "signals": [
-    {"id": "Q3_PQ35_ENG_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque"}
+    {"id": "Q3_PQ35_ENG_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "15AA"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
@@ -869,7 +869,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1ABD"}, "freq": 1,
   "signals": [
-    {"id": "Q3_MQB_DPF_OIL_ASH_MASS", "path": "Engine", "fmt": { "len": 32, "max": 512.003051, "mul": 0.0011921, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter oil ash mass"}
+    {"id": "Q3_MQB_DPF_OIL_ASH_MASS", "path": "Engine", "fmt": { "len": 32, "max": 512.0031, "mul": 0.0011921, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter oil ash mass"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1ABE"}, "freq": 1,
   "signals": [
@@ -877,7 +877,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1ABF"}, "freq": 1,
   "signals": [
-    {"id": "Q3_MQB_DPF_ASH_LOAD_LIMIT", "path": "Engine.DPF", "fmt": { "len": 16, "max": 511.9921875, "mul": 78.125, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter ash load limit"}
+    {"id": "Q3_MQB_DPF_ASH_LOAD_LIMIT", "path": "Engine.DPF", "fmt": { "len": 16, "max": 511.9922, "mul": 78.125, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter ash load limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1AC0"}, "freq": 1,
   "signals": [
@@ -957,7 +957,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2005"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2022, 2024], "from": 2026 },
   "signals": [
-    {"id": "Q3_PQ35_BRAKE_BOOSTER_P", "path": "Engine", "fmt": { "len": 16, "max": 5434.00032855, "mul": 0.08291753, "unit": "unknown" }, "name": "Brake booster pressure"}
+    {"id": "Q3_PQ35_BRAKE_BOOSTER_P", "path": "Engine", "fmt": { "len": 16, "max": 5434.0004, "mul": 0.08291753, "unit": "unknown" }, "name": "Brake booster pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2006"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2022, 2024], "from": 2026 },
   "signals": [
@@ -1117,7 +1117,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1063"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
-    {"id": "Q3_PQ35_CLUTCH_1_CHAR_CURVE_SHIFT", "path": "Transmission", "fmt": { "len": 16, "blsb": true, "max": 32.11166, "min": -32.11264, "mul": 9.8, "div": 10000, "sign": true, "unit": "millimeters" }, "name": "Clutch 1 characteristic curve shift"}
+    {"id": "Q3_PQ35_CLUTCH_1_CHAR_CURVE_SHIFT", "path": "Transmission", "fmt": { "len": 16, "blsb": true, "max": 32.1117, "min": -32.1127, "mul": 9.8, "div": 10000, "sign": true, "unit": "millimeters" }, "name": "Clutch 1 characteristic curve shift"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1069"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
@@ -1169,7 +1169,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1078"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
-    {"id": "Q3_PQ35_CLUTCH_2_CHAR_CURVE_SHIFT", "path": "Transmission", "fmt": { "len": 16, "blsb": true, "max": 32.11166, "min": -32.11264, "mul": 9.8, "div": 10000, "sign": true, "unit": "millimeters" }, "name": "Clutch 2 characteristic curve shift"}
+    {"id": "Q3_PQ35_CLUTCH_2_CHAR_CURVE_SHIFT", "path": "Transmission", "fmt": { "len": 16, "blsb": true, "max": 32.1117, "min": -32.1127, "mul": 9.8, "div": 10000, "sign": true, "unit": "millimeters" }, "name": "Clutch 2 characteristic curve shift"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "107E"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
@@ -1301,7 +1301,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1110"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
-    {"id": "Q3_PQ35_WORKING_HOURS", "path": "Transmission", "fmt": { "len": 32, "blsb": true, "max": 23860.929417, "mul": 2, "div": 360000, "unit": "unknown" }, "name": "Working hours"}
+    {"id": "Q3_PQ35_WORKING_HOURS", "path": "Transmission", "fmt": { "len": 32, "blsb": true, "max": 23860.9295, "mul": 2, "div": 360000, "unit": "unknown" }, "name": "Working hours"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1117"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
